@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bienvenue sur mon portfolio</h1>
+        <button id="theme-toggle" style="position:absolute;top:20px;right:30px;padding:8px 16px;border-radius:20px;border:none;background:#25F4EE;color:#fff;font-weight:bold;cursor:pointer;transition:background 0.3s;">Mode sombre</button>
+        <nav>
+            <ul>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <a href="https://www.tiktok.com/@kellian.1478" target="_blank" class="tiktok-link">
+                        <span class="tiktok-logo">
+                            <svg width="22" height="22" viewBox="0 0 48 48" fill="none">
+                                <g>
+                                    <circle cx="24" cy="24" r="24" fill="#25F4EE"/>
+                                    <path d="M32 16c0 2.21 1.79 4 4 4v4c-2.21 0-4-1.79-4-4h-4v10a6 6 0 1 1-6-6v4a2 2 0 1 0 2 2V16h8z" fill="#fff"/>
+                                    <path d="M36 20a4 4 0 0 1-4-4h-4v10a6 6 0 1 1-6-6v4a2 2 0 1 0 2 2V16h8c0 2.21 1.79 4 4 4z" fill="#FE2C55"/>
+                                </g>
+                            </svg>
+                        </span>
+                        TikTok
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <section id="about">
+        <h2>À propos de moi</h2>
+        <div id="about-container">
+            <div>
+                <img src="images/profil.jpg" alt="Photo de profil" style="width:120px;height:120px;border-radius:50%;display:block;margin:0 auto 15px auto;object-fit:cover;">
+                <p>Je m'appelle Kellian Mondia, j'ai 18 ans, je suis né le 01/03/2007.</p>
+            </div>
+            <div class="competences-bulle">
+                <strong>Mes compétences :</strong>
+                <ul>
+                    <li>Compétiteur</li>
+                    <li>Curieux</li>
+                    <li>Sociable</li>
+                    <li>Généreux</li>
+                    <li>Travailleur</li>
+                    <li>Autonome</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <h2>Mes projets</h2>
+        <div class="project-list">
+            <div class="project">
+                <!-- Ajoutez vos projets ici -->
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <form>
+            <input type="text" placeholder="Votre nom" required>
+            <input type="email" placeholder="Votre email" required>
+            <textarea placeholder="Votre message" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2025 Mon Portfolio</p>
+        <p>
+            Contact : 
+            <a href="mailto:kellianandony@gmail.com" style="color:#25F4EE;font-weight:bold;">
+                kellianandony@gmail.com
+            </a>
+        </p>
+    </footer>
+    <script>
+    // Mode sombre/clair
+    const btn = document.getElementById('theme-toggle');
+    btn.addEventListener('click', () => {
+        document.body.classList.toggle('dark-mode');
+        if(document.body.classList.contains('dark-mode')) {
+            btn.textContent = 'Mode clair';
+        } else {
+            btn.textContent = 'Mode sombre';
+        }
+    });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

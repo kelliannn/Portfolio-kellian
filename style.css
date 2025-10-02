@@ -1,0 +1,185 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #181824; /* Fond général bleu très foncé */
+    color: #22223b;      /* Texte principal gris foncé */
+}
+header {
+    background: #11111b; /* Header noir profond */
+    color: #25F4EE;      /* Titre bleu turquoise */
+    padding: 20px 0;
+    text-align: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a {
+    color: #25F4EE;      /* Liens de navigation bleu turquoise */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+    color: #FE2C55;      /* Hover rose TikTok */
+}
+section {
+    margin: 40px auto;
+    max-width: 800px;
+    background: #f8fafc; /* Sections gris très clair */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+#about-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+#about .competences-bulle {
+    background: #25F4EE;
+    color: #fff;
+    border-radius: 18px;
+    padding: 18px 24px;
+    min-width: 180px;
+    box-shadow: 0 4px 16px rgba(37,244,238,0.10);
+    font-size: 1em;
+    margin-top: 20px;
+    animation: pop-bulle 0.7s;
+}
+@keyframes pop-bulle {
+    0% { transform: scale(0.7); opacity: 0; }
+    80% { transform: scale(1.1); opacity: 1; }
+    100% { transform: scale(1); }
+}
+#about .competences-bulle ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+#about .competences-bulle li {
+    margin-bottom: 8px;
+    padding-left: 18px;
+    position: relative;
+}
+#about .competences-bulle li::before {
+    content: "✔";
+    color: #FE2C55;
+    position: absolute;
+    left: 0;
+    font-size: 1em;
+}
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #11111b; /* Footer noir profond */
+    color: #25F4EE;      /* Texte bleu turquoise */
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+form input, form textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+form button {
+    background: #FE2C55; /* Bouton rose TikTok */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+form button:hover {
+    background: #25F4EE; /* Hover bouton bleu turquoise */
+}
+.tiktok-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #25F4EE;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.tiktok-link:hover {
+    color: #FE2C55;
+}
+.tiktok-logo svg {
+    animation: tiktok-bounce 1s infinite alternate;
+}
+@keyframes tiktok-bounce {
+    0% { transform: translateY(0) scale(1);}
+    100% { transform: translateY(-4px) scale(1.1);}
+}
+/* Mode sombre */
+body.dark-mode {
+    background: #11111b;
+    color: #f8fafc;
+}
+body.dark-mode header,
+body.dark-mode footer {
+    background: #181824;
+    color: #25F4EE;
+}
+body.dark-mode section {
+    background: #22223b;
+    color: #f8fafc;
+}
+body.dark-mode .competences-bulle {
+    background: #22223b;
+    color: #25F4EE;
+}
+body.dark-mode nav ul li a {
+    color: #25F4EE;
+}
+body.dark-mode nav ul li a:hover {
+    color: #FE2C55;
+}
+body.dark-mode form input,
+body.dark-mode form textarea {
+    background: #181824;
+    color: #f8fafc;
+    border: 1px solid #444;
+}
+body.dark-mode form button {
+    background: #25F4EE;
+    color: #181824;
+}
+body.dark-mode form button:hover {
+    background: #FE2C55;
+    color: #fff;
+}
+/* Animation stylée à l'ouverture du site */
+body {
+    animation: fadeInSite 1.2s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@keyframes fadeInSite {
+    0% {
+        opacity: 0;
+        transform: scale(0.97) translateY(30px);
+        filter: blur(8px);
+    }
+    70% {
+        opacity: 1;
+        transform: scale(1.02) translateY(-6px);
+        filter: blur(0);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+        filter: blur(0);
+    }
+}
